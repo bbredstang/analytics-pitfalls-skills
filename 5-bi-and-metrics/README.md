@@ -18,7 +18,7 @@ Before the BI strategy, each dashboard and the readout, and the cards on charts 
 | [`analytics-pitfalls-seventy-percent-confidence`](../5-bi-and-metrics/frameworks/analytics-pitfalls-seventy-percent-confidence/SKILL.md) | The 70% Confidence Principle | [.zip](https://www.analyticspitfalls.com/library/skills/analytics-pitfalls-seventy-percent-confidence.zip) | [.skill](https://www.analyticspitfalls.com/library/skills/analytics-pitfalls-seventy-percent-confidence.skill) |
 | [`analytics-pitfalls-four-es`](../5-bi-and-metrics/frameworks/analytics-pitfalls-four-es/SKILL.md) | The Four E's | [.zip](https://www.analyticspitfalls.com/library/skills/analytics-pitfalls-four-es.zip) | [.skill](https://www.analyticspitfalls.com/library/skills/analytics-pitfalls-four-es.skill) |
 
-## The cards (16)
+## The cards (17)
 
 | Skill | What it is | Download | Cowork |
 |---|---|---|---|
@@ -38,5 +38,6 @@ Before the BI strategy, each dashboard and the readout, and the cards on charts 
 | [`analytics-pitfalls-story-first-data-second`](../5-bi-and-metrics/cards/analytics-pitfalls-story-first-data-second/SKILL.md) | Story First, Data Second (Storyboard Before You Build) | [.zip](https://www.analyticspitfalls.com/library/skills/analytics-pitfalls-story-first-data-second.zip) | [.skill](https://www.analyticspitfalls.com/library/skills/analytics-pitfalls-story-first-data-second.skill) |
 | [`analytics-pitfalls-sometimes-just-use-the-number`](../5-bi-and-metrics/cards/analytics-pitfalls-sometimes-just-use-the-number/SKILL.md) | Sometimes Just Use the Number (When a Chart Makes Things Worse) | [.zip](https://www.analyticspitfalls.com/library/skills/analytics-pitfalls-sometimes-just-use-the-number.zip) | [.skill](https://www.analyticspitfalls.com/library/skills/analytics-pitfalls-sometimes-just-use-the-number.skill) |
 | [`analytics-pitfalls-rearview-vs-windshield`](../5-bi-and-metrics/cards/analytics-pitfalls-rearview-vs-windshield/SKILL.md) | Rearview vs Windshield (Stop Driving While Staring Backwards) | [.zip](https://www.analyticspitfalls.com/library/skills/analytics-pitfalls-rearview-vs-windshield.zip) | [.skill](https://www.analyticspitfalls.com/library/skills/analytics-pitfalls-rearview-vs-windshield.skill) |
+| [`analytics-pitfalls-server-in-singapore`](../5-bi-and-metrics/cards/analytics-pitfalls-server-in-singapore/SKILL.md) | The Server in Singapore (When the Crowd Changed, Not the Behavior) | [.zip](https://www.analyticspitfalls.com/library/skills/analytics-pitfalls-server-in-singapore.zip) | [.skill](https://www.analyticspitfalls.com/library/skills/analytics-pitfalls-server-in-singapore.skill) |
 
 Every skill, and how to add one: [the README](../README.md).
