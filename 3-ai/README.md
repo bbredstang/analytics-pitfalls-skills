@@ -1,6 +1,17 @@
 # AI
 
-Before the AI strategy, and the cards on demos, adoption, agents and tolerances.
+The path from AI novice to AI native, before the AI strategy, and the cards on demos, adoption, agents and tolerances.
+
+## AI novice to AI native
+
+Eight stations from using AI on real work to working AI-native, each passed with a receipt someone else could check: https://www.analyticspitfalls.com/library/path. Start with `analytics-pitfalls-path`; the other three keep it running.
+
+| Skill | What it is | Download | Cowork |
+|---|---|---|---|
+| [`analytics-pitfalls-path`](../3-ai/analytics-pitfalls-path/SKILL.md) | AI novice to AI native | [.zip](https://www.analyticspitfalls.com/library/skills/analytics-pitfalls-path.zip) | [.skill](https://www.analyticspitfalls.com/library/skills/analytics-pitfalls-path.skill) |
+| [`analytics-pitfalls-steerco`](../3-ai/analytics-pitfalls-steerco/SKILL.md) | Steerco | [.zip](https://www.analyticspitfalls.com/library/skills/analytics-pitfalls-steerco.zip) | [.skill](https://www.analyticspitfalls.com/library/skills/analytics-pitfalls-steerco.skill) |
+| [`analytics-pitfalls-board-review`](../3-ai/analytics-pitfalls-board-review/SKILL.md) | Board review | [.zip](https://www.analyticspitfalls.com/library/skills/analytics-pitfalls-board-review.zip) | [.skill](https://www.analyticspitfalls.com/library/skills/analytics-pitfalls-board-review.skill) |
+| [`analytics-pitfalls-sweeps`](../3-ai/analytics-pitfalls-sweeps/SKILL.md) | Sweeps | [.zip](https://www.analyticspitfalls.com/library/skills/analytics-pitfalls-sweeps.zip) | [.skill](https://www.analyticspitfalls.com/library/skills/analytics-pitfalls-sweeps.skill) |
 
 ## Start with this
 

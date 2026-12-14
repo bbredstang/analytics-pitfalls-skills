@@ -12,12 +12,14 @@ New here? Add [`analytics-pitfalls`](1-start-here/analytics-pitfalls/SKILL.md), 
 |---|---|---|
 | [1-start-here](1-start-here/README.md) | Every card and framework as one skill. Add this first: your AI picks the card that fits. | 1 |
 | [2-strategy](2-strategy/README.md) | Focus, simplicity, adoption and delivery: what to build, what to kill, and how it gets used. | 23 |
-| [3-ai](3-ai/README.md) | Before the AI strategy, and the cards on demos, adoption, agents and tolerances. | 20 |
+| [3-ai](3-ai/README.md) | The path from AI novice to AI native, before the AI strategy, and the cards on demos, adoption, agents and tolerances. | 24 |
 | [4-data](4-data/README.md) | Before the data strategy, the four data layers from bronze to gold, and the cards on data foundations. Standing on Inmon and Kimball. | 23 |
 | [5-bi-and-metrics](5-bi-and-metrics/README.md) | Before the BI strategy, each dashboard and the readout, and the cards on charts and evidence. Standing on Few and Tufte. | 23 |
 | [6-leadership](6-leadership/README.md) | Teams, culture and the people side: it was never about the tech. | 10 |
 
 Each folder starts with its skills for a moment at work, then its frameworks and cards.
+
+Going from AI novice to AI native? [The path](https://www.analyticspitfalls.com/library/path) is eight stations, each passed with a receipt, and its four skills are in [3-ai](3-ai/README.md).
 
 ## Who they stand on
 
@@ -137,6 +139,10 @@ The skills for a moment at work run in order, the way a spec comes before a plan
 | [`analytics-pitfalls-porsche-at-the-front`](3-ai/cards/analytics-pitfalls-porsche-at-the-front/SKILL.md) | The Porsche at the Front (When the Digital Side Outruns the Factory) | [.zip](https://www.analyticspitfalls.com/library/skills/analytics-pitfalls-porsche-at-the-front.zip) | [.skill](https://www.analyticspitfalls.com/library/skills/analytics-pitfalls-porsche-at-the-front.skill) |
 | [`analytics-pitfalls-is-it-right`](3-ai/cards/analytics-pitfalls-is-it-right/SKILL.md) | Is It Right? (The Wrong Question to Ask of AI) | [.zip](https://www.analyticspitfalls.com/library/skills/analytics-pitfalls-is-it-right.zip) | [.skill](https://www.analyticspitfalls.com/library/skills/analytics-pitfalls-is-it-right.skill) |
 | [`analytics-pitfalls-legal-reads-everything`](3-ai/cards/analytics-pitfalls-legal-reads-everything/SKILL.md) | Legal Reads Everything (When Checking Every Answer Catches Less) | [.zip](https://www.analyticspitfalls.com/library/skills/analytics-pitfalls-legal-reads-everything.zip) | [.skill](https://www.analyticspitfalls.com/library/skills/analytics-pitfalls-legal-reads-everything.skill) |
+| [`analytics-pitfalls-path`](3-ai/analytics-pitfalls-path/SKILL.md) | AI novice to AI native | [.zip](https://www.analyticspitfalls.com/library/skills/analytics-pitfalls-path.zip) | [.skill](https://www.analyticspitfalls.com/library/skills/analytics-pitfalls-path.skill) |
+| [`analytics-pitfalls-steerco`](3-ai/analytics-pitfalls-steerco/SKILL.md) | Steerco | [.zip](https://www.analyticspitfalls.com/library/skills/analytics-pitfalls-steerco.zip) | [.skill](https://www.analyticspitfalls.com/library/skills/analytics-pitfalls-steerco.skill) |
+| [`analytics-pitfalls-board-review`](3-ai/analytics-pitfalls-board-review/SKILL.md) | Board review | [.zip](https://www.analyticspitfalls.com/library/skills/analytics-pitfalls-board-review.zip) | [.skill](https://www.analyticspitfalls.com/library/skills/analytics-pitfalls-board-review.skill) |
+| [`analytics-pitfalls-sweeps`](3-ai/analytics-pitfalls-sweeps/SKILL.md) | Sweeps | [.zip](https://www.analyticspitfalls.com/library/skills/analytics-pitfalls-sweeps.zip) | [.skill](https://www.analyticspitfalls.com/library/skills/analytics-pitfalls-sweeps.skill) |
 
 ### Data ([4-data](4-data/README.md))
 

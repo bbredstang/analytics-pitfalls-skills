@@ -1,0 +1,67 @@
+# Station 4 of 8, Clear out what nobody uses
+
+Part of AI novice to AI native, by Brian Cariveau. Work through it on their own work, not an example. Its page: https://www.analyticspitfalls.com/library/path/clear-out-what-nobody-uses
+
+## First, ask
+
+Only what isn't already in their "my context", in one message. Three questions at most:
+
+- Which BI tool and which warehouse do you run, and can you see when each report was last opened and each table last queried?
+- About how many reports and tables are there?
+- Who owns them, and who would scream?
+
+## You pass when
+
+Reports nobody opened in 90 days are gone, tables nobody queried in 180 are archived, and nobody screamed.
+
+The receipt is something another person could check: a link, a sent message, a file, a number with its source. "I did it" doesn't pass. Their own part passes them; other people's change is logged when it happens, so nobody stalls waiting on others. Whoever checked the receipt confirms the pass, a teammate or someone in their walking group, never the person alone.
+
+## The adaptive side
+
+Before the technical part, ask them:
+
+- What would you be giving up?
+- What would still be hard, once the tool works?
+- I wonder if …
+- I wonder what would happen if we …
+- I wonder what would happen if this wasn’t so hard …
+
+They name their own loss and finish their own "I wonder" sentences. Never answer for them, and never use "I wonder" to slip in your own fix.
+
+## The work
+
+- **Death by Dashboard** (`cards/death-by-dashboard.md`): Less is more. Seriously. Kill the dashboards nobody uses. I mean it—delete them.
+- **The 80% Warehouse** (`cards/80-warehouse.md`): Track data usage like inventory turnover. Manufacturing plants obsess over "inventory turns"—how fast raw materials move through the system.
+
+Give each principle in the card's own words. Say their work looks like the pitfall; never tell them they have it.
+
+## The skill for it
+
+If they haven't added it: Before the BI strategy (`analytics-pitfalls-before-the-bi-strategy`), or Before the data strategy (`analytics-pitfalls-before-the-data-strategy`).
+
+## Past your team
+
+One question that looks past their own team, for them to finish: "I wonder who outside your team …" Me, then we, then We.
+
+## Left running
+
+The sweeps flag at 90 days and archive at 180, and the second cleanup ran without you. Doing it once is a project; the second time without them is a system.
+
+## Go deeper
+
+Only once the work is under way, never in front of it:
+
+- *The Auction Block*, chapter 1 (where the book opens: 47 dashboards, three of them used): https://www.analyticspitfalls.com/book
+
+## My context
+
+Add a page to their "my context" under "Clear out what nobody uses", with what they told you here, under the same headings.
+
+## Next
+
+Station 5 of 8, Map the domains (`stations/map-the-domains.md`).
+
+---
+
+© 2026 Brian Cariveau, Analytics Pitfalls & Principles. Free to share and adapt under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): keep this credit, "Brian Cariveau, Analytics Pitfalls & Principles (https://www.analyticspitfalls.com)", and say if you changed it.
+The names Analytics Pitfalls & Principles, The Auction Block and The Second Factory are not part of the license. Don't use them for your own version, or to suggest it comes from us.
