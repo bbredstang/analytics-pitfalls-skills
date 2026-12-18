@@ -1,12 +1,12 @@
 ---
 name: analytics-pitfalls
-description: "Checks analytics and AI work against the 80 cards and 10 frameworks of Analytics Pitfalls & Principles, by Brian Cariveau. Use on a plan, request, dashboard, metric or AI project."
+description: "Checks analytics and AI work against the 81 cards and 10 frameworks of Analytics Pitfalls & Principles, by Brian Cariveau. Use on a plan, request, dashboard, metric or AI project."
 license: CC-BY-4.0
 ---
 
 # Analytics Pitfalls & Principles
 
-80 cards and 10 frameworks by Brian Cariveau, drawn from the novels *The Auction Block* and *The Second Factory* and from his own work. All of them, free: https://www.analyticspitfalls.com/library
+81 cards and 10 frameworks by Brian Cariveau, drawn from the novels *The Auction Block* and *The Second Factory* and from his own work. All of them, free: https://www.analyticspitfalls.com/library
 
 ## How to use it
 
@@ -44,11 +44,11 @@ What to find out, if you can’t already see it:
 ## Pitfalls
 
 - **We Forgot People Use This Stuff (The Tech Was Perfect, Adoption Was Zero)** (`cards/we-forgot-people-use-this-stuff.md`): pitfall, Adoption & Product. Design for humans, not for perfection. Talk to users early and often. Build for their skill level, not yours.
-- **Garbage In, Powerhouse Out? (Nope.)** (`cards/garbage-in-powerhouse-out.md`): pitfall, Data Foundations. Clean, simple data beats sophisticated models on dirty data every single time. Treat data quality like you'd treat raw materials in manufacturing—inspect, validate, reject defects before they enter the line.
 - **The Million User Mirage (Celebrating the Wrong Wins)** (`cards/million-user-mirage.md`): pitfall, Metrics & Evidence. Track what matters, not what looks good on a slide. Ask: "If this metric goes up, does revenue go up? Do customers get happier? Does the business actually win?"
-- **The 95% Confidence Trap (Perfection is the Enemy of Progress)** (`cards/95-confidence-trap.md`): pitfall, Metrics & Evidence. Ship at 70% confidence and learn fast. Set a decision deadline and work backward. At work: "Let’s wait until the data is perfect."
-- **Death by Dashboard (When More Became Less)** (`cards/death-by-dashboard.md`): pitfall, Dashboards & Visualization. Less is more. Seriously. Kill the dashboards nobody uses. I mean it—delete them. At work: "We need a dashboard for that."
+- **Garbage In, Powerhouse Out? (Nope.)** (`cards/garbage-in-powerhouse-out.md`): pitfall, Data Foundations. Clean, simple data beats sophisticated models on dirty data every single time. Treat data quality like you'd treat raw materials in manufacturing—inspect, validate, reject defects before they enter the line.
 - **Build the Picture First: Why Mockups Beat Requirements Documents** (`cards/build-the-picture-first.md`): pitfall, Delivery & Execution. Pictures are more powerful than words. Mockups are better specs than requirements documents. At work: "Send me the requirements doc first."
+- **Death by Dashboard (When More Became Less)** (`cards/death-by-dashboard.md`): pitfall, Dashboards & Visualization. Less is more. Seriously. Kill the dashboards nobody uses. I mean it—delete them. At work: "We need a dashboard for that."
+- **The 95% Confidence Trap (Perfection is the Enemy of Progress)** (`cards/95-confidence-trap.md`): pitfall, Metrics & Evidence. Ship at 70% confidence and learn fast. Set a decision deadline and work backward. At work: "Let’s wait until the data is perfect."
 - **Ice Cream Causes Drowning (When Numbers Lie)** (`cards/ice-cream-causes-drowning.md`): pitfall, Metrics & Evidence. Always ask: "What else could explain this relationship?" Correlation is a clue, not proof.
 - **The Coin Flip Fallacy (When Noise Looks Like Signal)** (`cards/coin-flip-fallacy.md`): pitfall, Metrics & Evidence. Don't confuse noise with signal. Before you react to a change, ask: "Is this statistically significant or just random fluctuation?"
 - **The Statistician Who Drowned (in a River with Average Depth 3 Feet)** (`cards/statistician-who-drowned.md`): pitfall, Metrics & Evidence. Dig into the distribution, not just the average. Look at medians, percentiles, outliers.
@@ -63,12 +63,12 @@ What to find out, if you can’t already see it:
 - **The Unicorn Delusion** (`cards/unicorn-delusion.md`): pitfall, Leadership & Teams. Unicorns aren't born. They're built. In six months you can turn a business analyst into someone who builds solutions, or a technical developer into someone who can do requirements.
 - **The Legacy Anchor (What Got You Here is Drowning You)** (`cards/legacy-anchor.md`): pitfall, Strategy & Focus. Charge forward and lead the way—always. Set aggressive quarterly goals (OKRs work great) and ask every 90 days: What's our next big move?
 - **Running in All Directions (The Tool Circus Nobody Asked For)** (`cards/running-in-all-directions.md`): pitfall, Strategy & Focus. Progress requires everyone running down the SAME side of the road together. When everyone picks different paths, you see small pockets of value team by team, but as a whole it diminishes your organization's fitness. At work: "Let’s buy a tool for that."
-- **Dead Weight Climbers** (`cards/dead-weight-climbers.md`): pitfall, Leadership & Teams. PSYCHOLOGICAL SAFETY + GENUINE EXCITEMENT = MOMENTUM: Transformation requires four things, not one or two, but all four: (1) A clear mountaintop everyone can see (2) A documented plan that gives psychological safety about what's coming (3) Genuine excitement—not forced enthusiasm (4) Shared commitment to climb together.
 - **The Island of Misfit Dashboards (When Nothing Talks to Anything)** (`cards/island-of-misfit-dashboards.md`): pitfall, Data Foundations. Build an ecosystem of interconnected solutions, not isolated products. Adopt a Product over Project mindset, but avoid monolithic systems—know when to erase a bubble and retire components when value diminishes.
-- **The Impatient Leader Trap** (`cards/impatient-leader-trap.md`): pitfall, Leadership & Teams. Broad transformation is NOT made with home runs. It's made with progress by the WHOLE team, driving down the SAME side of the road, week over week, month over month.
+- **Dead Weight Climbers** (`cards/dead-weight-climbers.md`): pitfall, Leadership & Teams. PSYCHOLOGICAL SAFETY + GENUINE EXCITEMENT = MOMENTUM: Transformation requires four things, not one or two, but all four: (1) A clear mountaintop everyone can see (2) A documented plan that gives psychological safety about what's coming (3) Genuine excitement—not forced enthusiasm (4) Shared commitment to climb together.
 - **Scope Creep (Death by "But What About...")** (`cards/scope-creep.md`): pitfall, Delivery & Execution. Do less! Focus on fewer things and scale them further. Maximize the value of what you choose to do. At work: "While you’re in there, can you also…"
-- **Metric Overload Paralysis** (`cards/metric-overload-paralysis.md`): pitfall, Strategy & Focus. Measure just 3-5 metrics that have a SIGNIFICANT halo effect on how you operate. At work: "Can you just add one more metric?"
+- **The Impatient Leader Trap** (`cards/impatient-leader-trap.md`): pitfall, Leadership & Teams. Broad transformation is NOT made with home runs. It's made with progress by the WHOLE team, driving down the SAME side of the road, week over week, month over month.
 - **The Goldilocks Data Model (Too Hot, Too Cold, Never Just Right)** (`cards/goldilocks-data-model.md`): pitfall, Data Foundations. A data model has ONE job: make data easier to use for those crafting solutions with it—the BI analysts and data scientists.
+- **Metric Overload Paralysis** (`cards/metric-overload-paralysis.md`): pitfall, Strategy & Focus. Measure just 3-5 metrics that have a SIGNIFICANT halo effect on how you operate. At work: "Can you just add one more metric?"
 - **The Sophistication Trap** (`cards/sophistication-trap.md`): pitfall, Strategy & Focus. Simple is what scales. Simple is what teams can execute. Simple is what actually transforms organizations.
 - **The Hero Worship Trap** (`cards/hero-worship-trap.md`): pitfall, Leadership & Teams. Dean Furness wisdom that changed everything: "You just need to help people understand their own personal average, and ensure it gets better week over week, month over month, year over year."
 - **The Telephone Game** (`cards/telephone-game.md`): pitfall, Delivery & Execution. Flatten the org. Get the person with the idea as close to the tools as possible.
@@ -109,6 +109,7 @@ What to find out, if you can’t already see it:
 - **The Blender (When Systems Get Mixed Before Anyone Knows What Each One Says)** (`cards/blender.md`): pitfall, Data Foundations. See each system alone before you put them together. Give every source system its own layer, one system at a time, in its domain: one call system, one website, one portal, one claims system.
 - **One System in a Gold Costume (When "All of It" Is Really the Biggest System)** (`cards/one-system-in-a-gold-costume.md`): pitfall, Data Foundations. System-agnostic means every system, one definition. Most teams call it gold. It's the layer the business, the dashboards and the AI agents read, so it has to be all of it, one way.
 - **The Server in Singapore (When the Crowd Changed, Not the Behavior)** (`cards/server-in-singapore.md`): pitfall, Metrics & Evidence. Before you fix the behavior, check the crowd. When a rate moves, ask what changed underneath it before you ask what changed in the people.
+- **The AirTag on the Dog (When a Dot on the Map Looks Like an Answer)** (`cards/airtag-on-the-dog.md`): pitfall, Metrics & Evidence. Before you run toward the dot, ask how old it is. Then ask what the tool was built to track.
 
 ## Principles
 
