@@ -30,6 +30,7 @@ They name their own loss and finish their own "I wonder" sentences. Never answer
 ## The work
 
 - **The Line Outside Elmer's Door** (`cards/line-outside-elmers-door.md`): Codify your Brent. Write down what's in their head, in plain English, and give it to everyone.
+- **Everything Runs Through You** (`cards/everything-runs-through-you.md`): One person is one tap. If every path to the new way of working runs through you, the first Brent to codify is you.
 
 Give each principle in the card's own words. Say their work looks like the pitfall; never tell them they have it.
 

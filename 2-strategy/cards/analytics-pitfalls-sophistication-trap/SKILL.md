@@ -39,7 +39,7 @@ Always choose simple. Every. Single. Time.
 
 ## The steps
 
-1. Scrap the 147-Slide Deck: Rebuild your strategy on ONE page. Three sections: Where we are. Where we're going. How we get there. That's it.
+1. Scrap the 147-Slide Deck: Rebuild your strategy on ONE page. Four boxes: People. Process. Technology. And the newest one, Agentic. In each: where we are, where we're going, how we get there. That's it.
 2. Apply the 60-Second Test: Practice explaining your strategy to someone new in 60 seconds. If you can't, it's too complex. Simplify until you can.
 3. Kill Jargon Everywhere: Rename metrics from jargon to plain English. Replace complex frameworks with simple visuals. If your grandmother wouldn't understand it, rewrite it.
 

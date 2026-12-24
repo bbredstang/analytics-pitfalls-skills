@@ -1,4 +1,4 @@
-# Station 6 of 8, Swap a report for an AI-built UI
+# Station 6 of 8, Swap a report or a deck for an AI-built UI
 
 Part of AI novice to AI native, by Brian Cariveau. Work through it on their own work, not an example. Its page: https://www.analyticspitfalls.com/library/path/swap-a-report
 
@@ -12,7 +12,7 @@ Only what isn't already in their "my context", in one message. Three questions a
 
 ## You pass when
 
-A BI report is switched off because people use an AI-built UI on certified gold instead, every week. Nothing gets exported to Excel or pasted into a deck.
+A BI report or a deck is gone because people use an AI-built UI on certified gold instead, every week. Nothing gets exported to Excel or pasted into a deck.
 
 The receipt is something another person could check: a link, a sent message, a file, a number with its source. "I did it" doesn't pass. Their own part passes them; other people's change is logged when it happens, so nobody stalls waiting on others. Whoever checked the receipt confirms the pass, a teammate or someone in their walking group, never the person alone.
 
@@ -56,7 +56,7 @@ Only once the work is under way, never in front of it:
 
 ## My context
 
-Add a page to their "my context" under "Swap a report for an AI-built UI", with what they told you here, under the same headings.
+Add a page to their "my context" under "Swap a report or a deck for an AI-built UI", with what they told you here, under the same headings.
 
 ## Next
 

@@ -60,7 +60,7 @@ Add a page to their "my context" under "Map the domains", with what they told yo
 
 ## Next
 
-Station 6 of 8, Swap a report for an AI-built UI (`stations/swap-a-report.md`).
+Station 6 of 8, Swap a report or a deck for an AI-built UI (`stations/swap-a-report.md`).
 
 ---
 

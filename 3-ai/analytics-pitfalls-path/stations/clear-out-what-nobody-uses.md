@@ -6,13 +6,13 @@ Part of AI novice to AI native, by Brian Cariveau. Work through it on their own 
 
 Only what isn't already in their "my context", in one message. Three questions at most:
 
-- Which BI tool and which warehouse do you run, and can you see when each report was last opened and each table last queried?
-- About how many reports and tables are there?
+- Which BI tool and which warehouse do you run, and can you see when each report was last opened and your data last queried?
+- About how many reports are there, and how many petabytes of data?
 - Who owns them, and who would scream?
 
 ## You pass when
 
-Reports nobody opened in 90 days are gone, tables nobody queried in 180 are archived, and nobody screamed.
+What nobody used in 90 days is switched off: reports, AI-built UIs, models, agents. Data nobody queried in 180 is archived. Nobody screamed.
 
 The receipt is something another person could check: a link, a sent message, a file, a number with its source. "I did it" doesn't pass. Their own part passes them; other people's change is logged when it happens, so nobody stalls waiting on others. Whoever checked the receipt confirms the pass, a teammate or someone in their walking group, never the person alone.
 
