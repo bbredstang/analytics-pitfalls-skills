@@ -12,7 +12,7 @@ Only what isn't already in their "my context", in one message. Three questions a
 
 ## You pass when
 
-The strategy you own or feed (AI, data or BI) is on one page, People, Process, Technology and Agentic, written with its skill, and the board of skeptics has poked holes in it.
+Your strategy is on one page, four boxes, and the board of skeptics has poked holes in it.
 
 The receipt is something another person could check: a link, a sent message, a file, a number with its source. "I did it" doesn't pass. Their own part passes them; other people's change is logged when it happens, so nobody stalls waiting on others. Whoever checked the receipt confirms the pass, a teammate or someone in their walking group, never the person alone.
 

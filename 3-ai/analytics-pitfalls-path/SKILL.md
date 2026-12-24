@@ -62,11 +62,11 @@ Each station adds a page under its own name, with the same headings. Nothing the
 
 1. **Use it for real** (`stations/use-it-for-real.md`): You’ve used AI on real work every working day for 30 days.
 2. **Ask for the big thing** (`stations/ask-for-the-big-thing.md`): You’ve finished one thing you’d never have had time for, and read every line of it yourself.
-3. **Put it on paper** (`stations/put-it-on-paper.md`): The strategy you own or feed (AI, data or BI) is on one page, People, Process, Technology and Agentic, written with its skill, and the board of skeptics has poked holes in it.
+3. **Put it on paper** (`stations/put-it-on-paper.md`): Your strategy is on one page, four boxes, and the board of skeptics has poked holes in it.
 4. **Clear out what nobody uses** (`stations/clear-out-what-nobody-uses.md`): What nobody used in 90 days is switched off: reports, AI-built UIs, models, agents. Data nobody queried in 180 is archived. Nobody screamed.
-5. **Map the domains** (`stations/map-the-domains.md`): One domain is done end to end: silver for each system, gold for all of them certified at three stars, and the semantic layer and ontology reading that gold.
-6. **Swap a report or a deck for an AI-built UI** (`stations/swap-a-report.md`): A BI report or a deck is gone because people use an AI-built UI on certified gold instead, every week. Nothing gets exported to Excel or pasted into a deck.
-7. **Hand the map to the agents** (`stations/agents-on-the-map.md`): Silver, gold, the semantic layer and the ontology are built by AI and certified at three stars, and an agent is using them across at least two domains in your map.
+5. **Map the domains** (`stations/map-the-domains.md`): One domain is done end to end, joined to the master data, at three stars.
+6. **Swap a report or a deck for an AI-built UI** (`stations/swap-a-report.md`): A report or a deck is gone. People use an AI-built UI on three-star gold instead, every week.
+7. **Hand the map to the agents** (`stations/agents-on-the-map.md`): An agent is doing real work across two domains on your map, both at three stars.
 8. **Pull someone up** (`stations/pull-someone-up.md`): Someone you helped passes a station.
 
 **Native.** People work differently. AI is how the work gets done. You work at the top of your license, and so do the people around you. What you built runs without you, and the shift has reached past your team toward the whole organization. The test: Take two weeks off, and nothing waits for you.

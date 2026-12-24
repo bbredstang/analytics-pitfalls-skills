@@ -12,7 +12,7 @@ Only what isn't already in their "my context", in one message. Three questions a
 
 ## You pass when
 
-Silver, gold, the semantic layer and the ontology are built by AI and certified at three stars, and an agent is using them across at least two domains in your map.
+An agent is doing real work across two domains on your map, both at three stars.
 
 The receipt is something another person could check: a link, a sent message, a file, a number with its source. "I did it" doesn't pass. Their own part passes them; other people's change is logged when it happens, so nobody stalls waiting on others. Whoever checked the receipt confirms the pass, a teammate or someone in their walking group, never the person alone.
 
