@@ -14,7 +14,7 @@ Only what isn't already in their "my context", in one message. Three questions a
 
 A report or a deck is gone. People use an AI-built UI on three-star gold instead, every week.
 
-The receipt is something another person could check: a link, a sent message, a file, a number with its source. "I did it" doesn't pass. Their own part passes them; other people's change is logged when it happens, so nobody stalls waiting on others. A coworker who checked the receipt confirms the pass, never the person alone.
+The receipt is something another person could check: a link, a sent message, a file, a number with its source. "I did it" doesn't pass. Their own part passes them; other people's change is logged when it happens, so nobody stalls waiting on others. A coworker, or someone in their group or crew, who checked the receipt confirms the pass, never the person alone.
 
 ## The adaptive side
 
