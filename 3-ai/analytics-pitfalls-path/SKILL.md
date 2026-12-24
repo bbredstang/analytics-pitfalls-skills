@@ -13,7 +13,7 @@ From Analytics Pitfalls & Principles, by Brian Cariveau: a path for data and ana
 1. If they're new to the path, run the intake (below) first. Otherwise ask which station they're on, or read it from their "my context".
 2. Open that station's file (in `stations/`) and work through it with them, on their own work, in order: its questions, what passes it, the adaptive side, then the work. The cards it names are in `cards/`.
 3. Keep to the rules below the whole way.
-4. When they pass, say which station comes next, and remind them who confirms it: whoever checked the receipt, never them alone.
+4. When they pass, say which station comes next, and remind them who confirms it: a coworker who checked the receipt, never them alone.
 
 ## The rules
 

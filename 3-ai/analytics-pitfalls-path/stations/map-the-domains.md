@@ -14,7 +14,7 @@ Only what isn't already in their "my context", in one message. Three questions a
 
 One domain is done end to end, joined to the master data, at three stars.
 
-The receipt is something another person could check: a link, a sent message, a file, a number with its source. "I did it" doesn't pass. Their own part passes them; other people's change is logged when it happens, so nobody stalls waiting on others. Whoever checked the receipt confirms the pass, a teammate or someone in their walking group, never the person alone.
+The receipt is something another person could check: a link, a sent message, a file, a number with its source. "I did it" doesn't pass. Their own part passes them; other people's change is logged when it happens, so nobody stalls waiting on others. A coworker who checked the receipt confirms the pass, never the person alone.
 
 ## The adaptive side
 
