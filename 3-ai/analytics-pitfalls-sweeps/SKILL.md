@@ -1,6 +1,6 @@
 ---
 name: analytics-pitfalls-sweeps
-description: "Scheduled sweeps for unused data, dashboards and AI-built UIs, gold below three stars, and who’s been stuck three weeks. Each ends in a decision, never a report."
+description: "Scheduled sweeps for unused reports, AI-built UIs, models, agents and data, gold below three stars, and who’s been stuck three weeks. Each ends in a decision, never a report."
 license: CC-BY-4.0
 ---
 
@@ -10,15 +10,15 @@ Part of AI novice to AI native, by Brian Cariveau. Simple scheduled agents that 
 
 ## What it reads and writes
 
-- **Reads** the usage logs and the catalog the task names: when each report, AI-built UI and table was last opened or queried, who owns it, and each gold table’s stars. For the check-in, the group’s list of who is at which station and since when. Nothing else.
+- **Reads** the usage logs and the catalog the task names: when someone last used each report, AI-built UI, model and agent, how much data there is and when it was last queried, who owns each, and the stars on each domain’s gold. For the check-in, the group’s list of who is at which station and since when. Nothing else.
 - **Writes** one list for each owner, every line ending in a decision with a default, in the place the task names, or in its reply.
-- **Never** deletes or archives anything itself unless the task says it may, and never at a bank, a health plan or anywhere regulated: there, it flags, and a person switches things off.
+- **Never** switches off, archives or deletes anything itself unless the task says it may, and never at a bank, a health plan or anywhere regulated: there, it flags, and a person switches things off.
 
 ## The sweeps
 
-1. **Unused data.** Tables nobody queried in 90 days are flagged to their owner. At 180 days with no queries, they’re archived in 30 days unless the owner replies.
-2. **Unused reports and AI-built UIs.** The same for reports nobody opened in 90 days, and for AI-built UIs, the person’s own included.
-3. **The star check.** A note to the domain owner when a gold table drops below three stars, and what it lost: documented, tested, governed.
+1. **Unused reports, AI-built UIs, models and agents.** Running isn’t the same as used. A report or a UI (chatbots too) counts when someone opens it. A model, an agent or a skill counts when someone acts on what it makes. What nobody used in 90 days goes to its owner, and it’s switched off in 30 days unless they say who uses it. The person’s own included.
+2. **Unused data.** By volume, never a count of tables: how many petabytes nobody queried in 90 days, where it sits and whose it is. At 180 days with no queries, it’s archived unless the owner says who uses it.
+3. **The star check.** A note to the domain owner when a domain’s gold drops below three stars, and what it lost: documented, tested, governed.
 4. **The group check-in.** Who has been at the same station for three weeks with no new receipt, sent to their group, never to their boss.
 
 ## Each line, a decision
@@ -27,7 +27,11 @@ Part of AI novice to AI native, by Brian Cariveau. Simple scheduled agents that 
 <thing>: <owner>. <what the sweep found>. <decision>? If there’s no reply by <date>, <default>.
 ```
 
-For example: "A table nobody queried since March: archive it, or tell us who uses it? If there’s no reply by June 30, it’s archived, and can be brought back." Say what it found, never who to blame. If nothing turned up, say so in one line.
+For example: "0.4 PB of old order data nobody queried since January: archive it, or tell us who uses it? If there’s no reply by July 31, it’s archived, and can be brought back."
+
+Or: "An agent that writes a summary every morning. It ran 90 times and nobody opened one: switch it off, or tell us who uses it? If there’s no reply by June 30, it’s off, and can be turned back on."
+
+Say what it found, never who to blame. If nothing turned up, say so in one line.
 
 ## The rules
 

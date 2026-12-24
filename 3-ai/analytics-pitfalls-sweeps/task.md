@@ -8,11 +8,11 @@ Put this in a scheduled task your team owns, in your AI tool or your own schedul
 Run the sweeps with the skill analytics-pitfalls-sweeps.
 - Read the usage logs and catalog at "<where they are>", and the group’s list at "<where it is>". Nothing else.
 - Write each owner’s list to "<where the lists go>". Change nothing else.
-- Flag only. Don’t archive or delete anything.
+- Flag only. Don’t switch off, archive or delete anything.
 - Use today’s date.
 ```
 
-Change "Flag only" when your team agrees the sweep may archive on its own. At a bank, a health plan or anywhere regulated, leave it.
+Change "Flag only" when your team agrees the sweep may switch off or archive on its own. At a bank, a health plan or anywhere regulated, leave it.
 
 ---
 

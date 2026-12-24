@@ -45,7 +45,7 @@ One question that looks past their own team, for them to finish: "I wonder who o
 
 ## Left running
 
-The sweeps flag at 90 days and archive at 180, and the second cleanup ran without you. Doing it once is a project; the second time without them is a system.
+The sweeps flag what nobody used in 90 days and data nobody queried in 180, and the second cleanup ran without you. Doing it once is a project; the second time without them is a system.
 
 ## Go deeper
 
